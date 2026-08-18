@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "lKb8NzbM3a8=",
+  "success": true,
+  "projectFilePath": "/workspaces/dotnet-docker/DockerAPI.csproj",
+  "expectedPackageFiles": [
+    "/home/vscode/.nuget/packages/microsoft.aspnetcore.openapi/10.0.10/microsoft.aspnetcore.openapi.10.0.10.nupkg.sha512",
+    "/home/vscode/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
+      "projectPath": "/workspaces/dotnet-docker/DockerAPI.csproj",
+      "warningLevel": 1,
+      "filePath": "/workspaces/dotnet-docker/DockerAPI.csproj",
+      "libraryId": "Microsoft.OpenApi",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

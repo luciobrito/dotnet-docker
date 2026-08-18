@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  api:
+    image: mcr.microsoft.com/devcontainers/dotnet:2-10.0
+    volumes:
+      - ..:/workspace:cached
+    ports:
+      - "5046:5046"
+    depends_on:
+      - db
+    working_dir: /workspace
+    networks:
+      - backend
+  db:
+    image: mysql:8.0
+    container_name: mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: 123
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+    networks:
+      - backend
+volumes:
+  mysql-data:
+
+networks:
+  backend:
+    driver: bridge
